@@ -1,0 +1,1 @@
+# Samsung-Galaxy-A53-5G-SM-A536B-One-UI-8-Security-Bootloader-Research
