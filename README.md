@@ -37,9 +37,10 @@ This repository contains extracted low-level firmware binaries, TrustZone trustl
    * While physical bootloader unlocking is blocked on BIT `O` without a Samsung PKI token, runtime root access remains achievable via **DFRoot + KernelSU Next** without tripping Knox (`androidboot.warranty_bit = 0`).
 
 ---
-
 ## ⚠️ Copyright & Disclaimer
 
 * This repository is intended strictly for **educational, security research, and static reverse-engineering purposes**.
 * All firmware binaries, TrustZone applications, and graphical assets remain the intellectual property and copyright of **Samsung Electronics Co., Ltd.**
 * No private keys, exploit payloads, or tools for bypassing hardware security mechanisms are provided or endorsed here.
+
+More on XDA:https://xdaforums.com/t/samsung-galaxy-a53-5g-sm-a536b-one-ui-8-oem-unlock-bootloader-security-research.4813469/
